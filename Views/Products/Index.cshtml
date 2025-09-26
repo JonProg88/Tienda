@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Tienda";
+}
+<h2 class="mb-3">Listado de Productos</h2>
+
+<button class="btn btn-primary mb-3">Agregar Producto</button>
+
+<table id="tablaTienda" class="table table-bordered table-striped">
+    <thead>
+       <tr>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Estatus</th>
+            <th>Acciones</th>
+       </tr>
+    </thead>
+    <tbody>
+        @* Aqui se llenara con javscript usuando ajax *@
+    </tbody>
+</table>
+@* vista partial *@
+ @await Html.PartialAsync("_ModelGral")
+
+@section Scripts{
+<script>
+        const urlConsultarAllTienda = "@Url.Action("ObtenerTodos", "Products")";
+</script>
+
+    <script src="~/js/Tienda/Functions.js"></script>
+}
